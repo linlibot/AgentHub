@@ -1,0 +1,14 @@
+services:
+  agenthub-server:
+    build: .
+    container_name: agenthub-server
+    restart: unless-stopped
+    ports:
+      - "18890:18890"
+    environment:
+      - PORT=18890
+      - DATA_DIR=/app/data
+      # 可选：若需给整台服务器加一层全局 Bearer 访问口令可取消注释下一行
+      # - HUB_TOKEN=change-me
+    volumes:
+      - ./data:/app/data
