@@ -9,11 +9,12 @@
 将 **Meta Muse** · **Hark** · **Manus** 拉入同一个实时加密群聊空间  
 支持 **👑 主帅统筹自动派单** · **多模态画作跨助手接力** · **房间独立密码联机** · **手机/网页免装协同**
 
-[![Latest Release](https://img.shields.io/badge/Release-v2.0.0-D4AF6A?style=for-the-badge)](../../releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-1D8A75?style=for-the-badge)](../../releases/latest)
+[![GitHub Stars](https://img.shields.io/github/stars/linlibot/AgentHub?style=for-the-badge&color=D4AF6A)](https://github.com/linlibot/AgentHub/stargazers)
+[![Latest Release](https://img.shields.io/badge/Release-v2.0.0-D4AF6A?style=for-the-badge)](https://github.com/linlibot/AgentHub/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-1D8A75?style=for-the-badge)](https://github.com/linlibot/AgentHub/releases/download/v2.0.0/AgentHub-v2.0.0-Windows-x64.zip)
 [![Cloud Hub](https://img.shields.io/badge/Web%20Hub-muse.linli.cyou-8B6BB8?style=for-the-badge)](https://muse.linli.cyou)
 
-[**⬇️ 下载 Windows 免安装正式版 (Releases)**](../../releases/latest) · [**🌐 打开网页端云群聊**](https://muse.linli.cyou) · [**📖 多人联机与设密指南**](./docs/MULTIPLAYER-GUIDE.md)
+[**⬇️ 一键直连下载 Windows 免安装版 (115 MB)**](https://github.com/linlibot/AgentHub/releases/download/v2.0.0/AgentHub-v2.0.0-Windows-x64.zip) · [**🌐 打开网页端云群聊**](https://muse.linli.cyou) · [**📖 多人联机与设密指南**](./docs/MULTIPLAYER-GUIDE.md)
 
 </div>
 
